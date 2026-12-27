@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Neura | Prediction</title
+  ><link rel="stylesheet" href="css/style.css" />
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="37" height="37" viewBox="0 0 40 40">
+          <rect width="40" height="40" rx="13" fill="#5746c8" />
+          <path
+            d="M6 21h7l4-11 6 20 4-12 2 3h5"
+            stroke="white"
+            stroke-width="3"
+            stroke-linejoin="round"
+            fill="none"
+          /></svg
+        >Neura
+      </div>
+      <nav>
+        <a href="index.html">Overview</a
+        ><a href="assessment.html" aria-current="page">Prediction</a
+        ><a href="models.html">Results</a><a href="about.html">Method</a>
+      </nav>
+    </header>
+    <main>
+      <aside>
+        <div>
+          <div class="tag">ACADEMIC DEMO</div>
+          <h1>Brain stroke<br />prediction</h1>
+          <p>
+            Explore how a neural network classifies ten health and lifestyle
+            details.
+          </p>
+        </div>
+        <img src="images/brain.svg" alt="" />
+        <article>
+          <b>Before you begin</b>
+          <p>
+            This model can be wrong. It cannot confirm or rule out a stroke.
+            Suspect a stroke? Call emergency services now.
+          </p>
+        </article>
+      </aside>
+      <form autocomplete="off">
+        <div class="row">
+          <h2>Patient details</h2>
+          <button type="reset">Clear form</button>
+        </div>
+        <div class="demo">
+          <button type="button">Load example A</button
+          ><button type="button">Load example B</button
+          ><button
+            type="button"
+            onclick="document.querySelector('dialog').showModal()"
+          >
+            Model details
+          </button>
+        </div>
+        <div id="fields"></div>
+        <button class="primary">Check model prediction　 →</button
+        ><small>Private by design · Details stay in this browser tab</small>
+      </form>
+      <section id="result" hidden tabindex="-1">
+        <div class="tag">ACADEMIC MODEL REPORT</div>
+        <h2>Brain stroke classification</h2>
+        <p id="date"></p>
+        <div id="badge"></div>
+        <p id="advice"></p>
+        <p class="notice" id="warning"></p>
+        <h3>Entered details</h3>
+        <dl></dl>
+        <div class="row">
+          <button id="edit">Edit details</button
+          ><button class="primary" onclick="window.print()">
+            Print report
+          </button>
+        </div>
+        <button id="clear">Clear and start over</button>
+      </section>
+    </main>
+    <footer>
+      <b>Possible stroke?</b> Sudden facial drooping, arm weakness or trouble
+      speaking needs emergency help. Call local emergency services immediately,
+      even if symptoms stop. Do not wait for this result.
+      <a
+        href="https://www.cdc.gov/stroke/signs-symptoms/index.html"
+        target="_blank"
+        rel="noreferrer"
+        >CDC stroke signs ↗</a
+      >
+    </footer>
+    <dialog>
+      <h2>About Neura</h2>
+      <p>RVITM · BCS586 · Team 006</p>
+      <p>
+        The neural network learns patterns in records labelled stroke or no
+        stroke. It does not assess current symptoms or estimate a person's
+        future probability of stroke.
+      </p>
+      <p id="stats"></p>
+      <p>
+        Training used 3,598 original and 715 synthetic records. The model has no
+        independent clinical validation. The app uses no remote prediction API
+        or database. Keep printed copies private.
+      </p>
+      <button onclick="this.closest('dialog').close()">Close</button>
+    </dialog>
+    <script src="model/weights.js"></script>
+    <script src="js/predict.js"></script>
+    <script src="js/form.js"></script>
+    <footer>
+      <b>Possible stroke?</b> Sudden facial drooping, arm weakness or trouble
+      speaking needs emergency help. Call local emergency services immediately,
+      even if symptoms stop. Do not wait for this result.
+      <a
+        href="https://www.cdc.gov/stroke/signs-symptoms/index.html"
+        target="_blank"
+        rel="noreferrer"
+        >CDC stroke signs ↗</a
+      >
+    </footer>
+  </body>
+</html>

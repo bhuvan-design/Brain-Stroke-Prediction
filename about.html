@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Neura | Method</title
+  ><link rel="stylesheet" href="css/style.css" />
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="37" height="37" viewBox="0 0 40 40">
+          <rect width="40" height="40" rx="13" fill="#5746c8" />
+          <path
+            d="M6 21h7l4-11 6 20 4-12 2 3h5"
+            stroke="white"
+            stroke-width="3"
+            stroke-linejoin="round"
+            fill="none"
+          /></svg
+        >Neura
+      </div>
+      <nav>
+        <a href="index.html">Overview</a><a href="assessment.html">Prediction</a
+        ><a href="models.html">Results</a
+        ><a href="about.html" aria-current="page">Method</a>
+      </nav>
+    </header>
+    <main class="paper">
+      <div class="tag">DEEP LEARNING BASED BRAIN STROKE PREDICTION SYSTEM</div>
+      <h1>How Neura works</h1>
+      <p>RV Institute of Technology and Management · BCS586 · Team 006</p>
+      <h3><span>01</span> Training data</h3>
+      <p>
+        The project uses 5,140 original records. Training combines 3,598
+        original rows with 715 synthetic positives. Validation uses 514 original
+        rows and testing uses 1,028. Neither the split nor the synthetic flag
+        enters the network.
+      </p>
+      <h3><span>02</span> Ten fields become 19 numbers</h3>
+      <p>
+        Five numerical fields are standardized using training statistics. Five
+        categorical fields become 14 binary indicators. The browser requires
+        every field before it runs the model.
+      </p>
+      <h3><span>03</span> One network makes the prediction</h3>
+      <p>
+        Three hidden layers with 64, 32 and 16 neurons process the inputs. The
+        ANN trained with focal loss produces a sigmoid score. A score at or
+        above approximately 0.45895 gives a positive label. This score is not a
+        personal probability of stroke.
+      </p>
+      <h3><span>04</span> What the result means</h3>
+      <p>
+        The model learns patterns associated with recorded stroke labels. It has
+        no defined prediction time frame or external clinical validation. It
+        cannot assess symptoms. The app processes details locally without
+        storing them in a database. Keep printed copies private.
+      </p>
+      <a class="cta" href="models.html">View test performance →</a>
+    </main>
+    <footer>
+      <b>Possible stroke?</b> Sudden facial drooping, arm weakness or trouble
+      speaking needs emergency help. Call local emergency services immediately,
+      even if symptoms stop. Do not wait for this result.
+      <a
+        href="https://www.cdc.gov/stroke/signs-symptoms/index.html"
+        target="_blank"
+        rel="noreferrer"
+        >CDC stroke signs ↗</a
+      >
+    </footer>
+  </body>
+</html>

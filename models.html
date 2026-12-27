@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Neura | Results</title
+  ><link rel="stylesheet" href="css/style.css" />
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="37" height="37" viewBox="0 0 40 40">
+          <rect width="40" height="40" rx="13" fill="#5746c8" />
+          <path
+            d="M6 21h7l4-11 6 20 4-12 2 3h5"
+            stroke="white"
+            stroke-width="3"
+            stroke-linejoin="round"
+            fill="none"
+          /></svg
+        >Neura
+      </div>
+      <nav>
+        <a href="index.html">Overview</a><a href="assessment.html">Prediction</a
+        ><a href="models.html" aria-current="page">Results</a
+        ><a href="about.html">Method</a>
+      </nav>
+    </header>
+    <main class="paper">
+      <div class="tag">HELD-OUT TEST SET　 /　 1,028 ORIGINAL RECORDS</div>
+      <h1>Compare models</h1>
+      <p>
+        The website uses the ANN alone. The five other classifiers are
+        benchmarks from the notebook.
+      </p>
+      <label
+        >Choose a metric<select id="metric">
+          <option>Accuracy</option>
+          <option>Recall</option>
+          <option>Precision</option>
+        </select></label
+      >
+      <div id="chart" aria-live="polite"></div>
+      <p id="description"></p>
+      <p class="notice">
+        The ANN found 34 of 81 positives and missed 47. It also flagged 120 of
+        947 negatives incorrectly. Always predicting negative would score 92.12%
+        accuracy here but detect zero positives.
+      </p>
+      <a class="cta" href="about.html">How the model works →</a>
+    </main>
+    <script src="js/results.js"></script>
+    <footer>
+      <b>Possible stroke?</b> Sudden facial drooping, arm weakness or trouble
+      speaking needs emergency help. Call local emergency services immediately,
+      even if symptoms stop. Do not wait for this result.
+      <a
+        href="https://www.cdc.gov/stroke/signs-symptoms/index.html"
+        target="_blank"
+        rel="noreferrer"
+        >CDC stroke signs ↗</a
+      >
+    </footer>
+  </body>
+</html>
